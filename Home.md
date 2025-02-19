@@ -1,4 +1,4 @@
 Screenshot:
 
-![image](https://github.com/user-attachments/assets/8c9a71c6-15d2-483e-9c5d-3f4f62b7bc36)
+![image](https://github.com/user-attachments/assets/9b7a84a6-579d-4b83-99c5-408b88839f08)
 
